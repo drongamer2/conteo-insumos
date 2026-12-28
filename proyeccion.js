@@ -8,7 +8,7 @@ const PX_BASE={f:"2026-11-16",t:"2026-11-16",g:80,i:[["16086-Frapuccino Base Loc
 /* Nombres del reporte que no se parecen lo suficiente a los del catálogo. */
 const PX_LINK0={'301427 Leche Entera Cj/6 Pzas/2L':260,'306517 Leche Deslact Suprema 1LT':261,'306036 Leche Deslacto Light 1LT':262,
   '306035 Leche Light 1 LT':263,'306577 YogurtNaturalSinAzu900gr':265,'Media Baguette':231,'Salsa Panettone 1.86lt':215,
-  'Toffee Nut Sprinkles Topping 11o':102,'Topping Cranberry Azucar1bt 141g':105,'Topping Salsa Cranberry1bte 12':103};
+  'Toffee Nut Sprinkles Topping 11o':102,'Topping Cranberry Azucar1bt 141g':105,'Topping Salsa Cranberry1bte 12':103,'NuecesChoco':null};
 const PX_DIA=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],PX_DIAL=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 let pxPacksOpen=false,pxPacksFil='falta',pxPresRow=null,PX={},pxH=7,pxDel=null,pxUp=null,pxErr='',pxMsg='',pxLinkOpen=false,pxLinkRow=null,pxSet=false,pxFil='todo',pxDelRep=null;
 const pxDoc=()=>root.collection('config').doc('proyeccion');
