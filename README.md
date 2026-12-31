@@ -8,6 +8,16 @@ App web para contar el inventario de la tienda desde el celular o iPad. Varias p
 
 Abrir: https://drongamer2.github.io/conteo-insumos/
 
+## Segunda dirección (Firebase Hosting)
+
+Algunas compañías celulares no dejan abrir `github.io`. La misma app, con la misma base de datos y el mismo PIN, se publica también en https://sbx-inventario-8f251.web.app/
+
+GitHub Pages se actualiza solo al cambiar `main`; esta dirección no. Para publicarla o actualizarla, abre https://shell.cloud.google.com con la cuenta de Google dueña del proyecto de Firebase y ejecuta:
+
+```
+rm -rf ~/conteo && git clone -q https://github.com/drongamer2/conteo-insumos ~/conteo && cd ~/conteo && firebase deploy --only hosting
+```
+
 ## Recetas
 
 `recetas.js` tiene las recetas estándar de 72 bebidas (calientes, heladas y Frappuccinos) más la Vainilla Sweet Cream, tomadas de los manuales de la tienda. Cada paso que usa un insumo apunta a su id del catálogo, así la pestaña **Consumo** calcula el consumo teórico a partir de las ventas (nombre en el reporte: "Bebida Tamaño", por ejemplo "Latte Grande"). La pestaña **Recetas** muestra cada receta con sus pasos e insumos por tamaño. Los ml de leche por tamaño son estimados y se ajustan en la app.
